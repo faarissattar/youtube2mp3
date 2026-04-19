@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube to MP3</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      background: #000;
+      color: #fff;
+      width: 240px;
+      padding: 20px 16px 18px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .header img {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+    }
+
+    .header-text {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .header-title {
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.3px;
+      color: #fff;
+    }
+
+    .header-sub {
+      font-size: 11px;
+      color: #636366;
+      letter-spacing: 0.1px;
+    }
+
+    .divider {
+      height: 0.5px;
+      background: #2c2c2e;
+      margin-bottom: 14px;
+    }
+
+    button {
+      width: 100%;
+      padding: 13px;
+      background: #ff3b30;
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.2px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: opacity 0.1s;
+    }
+
+    button:active:not(:disabled) { opacity: 0.75; }
+
+    button:disabled {
+      background: #1c1c1e;
+      color: #3a3a3c;
+      cursor: default;
+    }
+
+    #status {
+      font-size: 12px;
+      color: #636366;
+      text-align: center;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="icons/icon48.png">
+    <div class="header-text">
+      <span class="header-title">YouTube to MP3</span>
+      <span class="header-sub">Saves to ~/Desktop/Beats</span>
+    </div>
+  </div>
+  <div class="divider"></div>
+  <button id="download-btn" disabled>Download</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

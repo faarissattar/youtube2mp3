@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube to MP3",
+  "version": "2.0",
+  "description": "One-click download of the current YouTube video as MP3 via yt-dlp",
+  "permissions": ["activeTab", "nativeMessaging", "notifications"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Download as MP3",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
